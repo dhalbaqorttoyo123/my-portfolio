@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html lang="so">
+<html lang="en">
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
@@ -7,51 +7,62 @@
   <link rel="stylesheet" href="style.css" />
 </head>
 <body>
-  <header class="hero">
-    <nav class="nav">
-      <h2 class="logo">Badri.</h2>
-      <div class="links">
-        <a href="#about">Ku Saabsan</a>
-        <a href="#projects">Mashaariicda</a>
-        <a href="#contact">Xiriir</a>
-      </div>
+  <header class="navbar">
+    <a class="logo" href="#home">Badri.</a>
+    <nav>
+      <a href="#about">About</a>
+      <a href="#skills">Skills</a>
+      <a href="#projects">Projects</a>
+      <a href="#contact">Contact</a>
     </nav>
-    <div class="hero-content">
-      <h1>Salaan, waxaan ahay Badri Anis</h1>
-      <p>Arday baranaya horumarinta webka (Web Development), Git & GitHub, iyo dhisidda mashaariic casri ah.</p>
-      <a href="#projects" class="btn">Eeg Mashaariicda</a>
-    </div>
   </header>
 
   <main>
+    <section id="home" class="hero">
+      <h1>Hi, I'm Badri Anis, Full Stack Developer</h1>
+      <p>Student learning web development, Git &amp; GitHub, and building modern projects.</p>
+      <a class="btn" href="#projects">View Projects</a>
+    </section>
+
     <section id="about" class="section">
-      <h2>Ku Saabsan</h2>
-      <p>Waxaan xiiseeyaa dhisidda website-yo nadiif ah, dhaqso badan, oo ka shaqeeya qalabka oo dhan. Hadda waxaan ka shaqeynayaa assignment-kayga Git, GitHub, iyo Vercel.</p>
+      <h2>About Me</h2>
+      <p>
+        I enjoy building clean, fast websites that work well on phones and computers.
+        I'm currently working on my Git, GitHub, and Vercel assignment.
+      </p>
+    </section>
+
+    <section id="skills" class="section">
+      <h2>Skills</h2>
+      <div class="skills">
+        <span>HTML</span>
+        <span>CSS</span>
+        <span>JavaScript</span>
+        <span>Node.js</span>
+        <span>React</span>
+        <span>Git &amp; GitHub</span>
+      </div>
     </section>
 
     <section id="projects" class="section">
-      <h2>Mashaariicda</h2>
+      <h2>Projects</h2>
       <div class="grid">
         <div class="card">
-          <h3>Portfolio Website</h3>
-          <p>Website-kayga shakhsiyeed oo lagu dhisay HTML iyo CSS, laguna daabacay Vercel.</p>
-        </div>
-        <div class="card">
-          <h3>Git & GitHub Workflow</h3>
-          <p>Maaraynta koodka iyo isku xirka kaydka GitHub si joogto ah.</p>
+          <h3>Git &amp; GitHub Workflow</h3>
+          <p>Managing code and connecting it to a GitHub repository to work and share projects.</p>
         </div>
       </div>
     </section>
 
     <section id="contact" class="section">
-      <h2>Xiriir</h2>
+      <h2>Contact</h2>
       <p>Email: <a href="mailto:baasheaniis14@gmail.com">baasheaniis14@gmail.com</a></p>
-      <p>GitHub: <a href="https://github.com/dhalbaqorttoyo123" target="_blank">github.com/dhalbaqorttoyo123</a></p>
+      <p>GitHub: <a href="https://github.com/dhalbaqorttoyo123" target="_blank" rel="noopener">github.com/dhalbaqorttoyo123</a></p>
     </section>
   </main>
 
   <footer class="footer">
-    <p>© 2026 Badri Anis. Dhammaan xuquuqdu way dhowran tahay.</p>
+    <p>&copy; 2026 Badri Anis. All rights reserved.</p>
   </footer>
 </body>
 </html>
