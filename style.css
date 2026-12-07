@@ -37,8 +37,45 @@ a { color: #22d3ee; }
 .navbar nav a:hover { color: #22d3ee; }
 
 .hero {
-  padding: 100px 8%;
+  padding: 80px 8%;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 40px;
+  flex-wrap: wrap;
 }
+
+.hero-text { flex: 1 1 320px; }
+
+.hero-img {
+  flex: 1 1 320px;
+  max-width: 480px;
+  width: 100%;
+}
+
+.about {
+  display: flex;
+  align-items: center;
+  gap: 28px;
+  flex-wrap: wrap;
+}
+
+.avatar {
+  width: 140px;
+  height: 140px;
+  border-radius: 50%;
+  border: 3px solid #22d3ee;
+}
+
+.card img {
+  width: 100%;
+  border-radius: 8px;
+  margin-bottom: 14px;
+  display: block;
+}
+
+.card { transition: transform 0.2s; }
+.card:hover { transform: translateY(-6px); }
 
 .hero h1 {
   font-size: clamp(2rem, 5vw, 3rem);
